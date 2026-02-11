@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love-o-Meter Stress Test</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="floating-hearts">
+        <span style="left: 10%; animation-delay: 0s;">🌷</span>
+        <span style="left: 20%; animation-delay: 2s;">🌹</span>
+        <span style="left: 30%; animation-delay: 4s;">🌷</span>
+        <span style="left: 40%; animation-delay: 1s;">🌺</span>
+        <span style="left: 50%; animation-delay: 3s;">🌷</span>
+        <span style="left: 60%; animation-delay: 5s;">🌹</span>
+        <span style="left: 70%; animation-delay: 2.5s;">🌺</span>
+        <span style="left: 80%; animation-delay: 4.5s;">🌷</span>
+        <span style="left: 90%; animation-delay: 1.5s;">🌹</span>
+    </div>
+
+    <div class="container">
+        <h1>Love-o-Meter Stress Test</h1>
+        <p class="subtitle">Test your compatibility</p>
+    
+        <input type="text" id="name1" placeholder="Enter your name">
+        <input type="text" id="name2" placeholder="Enter their name">
+        <br>
+        
+        <button id="calculateBtn" onclick="calculateLove()">Calculate</button>
+        <button id="retryBtn" onclick="retryCalculation()" style="display: none;">Try Again</button>
+
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+    </div>
+
+    <div class="result"></div>
+    <div class="errors"></div>
+    <div class="invite"></div>
+    <div class="buttons-container" id="buttonsContainer">
+        <button id="yesBtn" class="yes-btn" onclick="handleYes()">Yes!!!!</button>
+        <button id="noBtn" class="no-btn" onclick="handleNo()">No</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
